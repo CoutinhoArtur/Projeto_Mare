@@ -41,7 +41,7 @@ $produtos = $conn->query("SELECT p.id, p.nome, p.descricao, p.preco, p.imagem, f
                 <td><?php echo $row['id']; ?></td>
                 <td><?php echo $row['nome']; ?></td>
                 <td><?php echo $row['descricao']; ?></td>
-                <td><?php echo $row['preco']; ?></td>
+                <td><?php echo 'R$ ' . number_format($row['preco'], 2, ',', '.'); ?></td>
                 <td><?php echo $row['fornecedor_nome']; ?></td>
                 <td>
                     <?php if ($row['imagem']): ?>
